@@ -287,6 +287,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/valencia/"/>
   </url>
   <url>
+    <loc>https://paularubionutricionista.com/nutricionista-online/sevilla/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paularubionutricionista.com/nutricionista-online/sevilla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paularubionutricionista.com/en/nutritionist/sevilla/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/sevilla/"/>
+  </url>
+  <url>
+    <loc>https://paularubionutricionista.com/en/nutritionist/sevilla/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paularubionutricionista.com/nutricionista-online/sevilla/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paularubionutricionista.com/en/nutritionist/sevilla/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/sevilla/"/>
+  </url>
+  <url>
     <loc>https://paularubionutricionista.com/tcp-corto-radio-que-comer/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
