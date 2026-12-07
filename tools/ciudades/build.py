@@ -10,13 +10,13 @@ ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://paularubionutricionista.com"
 NUTRIA = "https://nutriaplans.com/marketplace/paufly"
 
-# slug, nombre, centros (es, en), línea de tripulación (o None)
+# slug, nombre (o (castellano, inglés) si cambia: "Sevilla"/"Seville"), centros (es, en), línea de tripulación (o None)
 CIUDADES = [
     ("madrid", "Madrid", ("los centros Eurofins y Abolab de Madrid", "any Eurofins or Abolab centre in Madrid"), True),
     ("barcelona", "Barcelona", ("cualquier centro Eurofins de Barcelona", "any Eurofins centre in Barcelona"), True),
     ("vigo", "Vigo", ("cualquier centro Eurofins de Vigo", "any Eurofins centre in Vigo"), False),
     ("santander", "Santander", ("cualquier centro Eurofins de Santander", "any Eurofins centre in Santander"), False),
-    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),
+    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),    ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla", "any Eurofins centre in Seville"), False),
 ]
 
 glow = (ROOT / "planes/glow/index.html").read_text()
@@ -289,7 +289,8 @@ def page(t):
 
 for slug, city, centros, crew in CIUDADES:
     for lang in ("es", "en"):
-        t = texts(lang, slug, city, centros, crew)
+        name = city if isinstance(city, str) else city[0 if lang == "es" else 1]
+        t = texts(lang, slug, name, centros, crew)
         dest = ROOT / t["path"].strip("/") / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page(t))
