@@ -44,7 +44,7 @@ Criterios que Paula ya ha decidido (noviembre de 2026):
 - Nunca enlaces a productos (Amazon, tiendas, marcas). El nombre del producto puede ir como texto.
 - **Nunca se publican dosis** de suplementos ni medicamentos (melatonina, etc.): se dice qué dice la evidencia y se remite a consultarlo con un profesional.
 - Todo dato de salud se contrasta con fuentes (PubMed, con su DOI) y las fuentes van listadas al final de la página. Nada de memoria.
-- Diagnoseum (empresa de analíticas de la que Paula es cofundadora): se menciona para quien vive en España, también en las páginas en inglés (hay muchos extranjeros en España que buscan en inglés). Fórmula aprobada: «eliges a la carta lo que quieres medir, sin volante y con el respaldo de Eurofins». En inglés: «you choose exactly what you want to test, no doctor's referral needed, backed by Eurofins». Nunca «tu médico no sabe/no mide esto». Los enlaces a diagnoseum.com llevan parámetros `utm_`. Diagnoseum es intermediario y no tiene dirección propia: quien compra puede sacarse la sangre en **cualquier centro Eurofins** de España y, en Madrid, también en los de **Abolab**. En la web no se ponen direcciones concretas de centros (cambian y no se pueden comprobar desde aquí): se dice «en cualquier centro Eurofins de {ciudad}».
+- Diagnoseum (empresa de analíticas de la que Paula es cofundadora): se menciona para quien vive en España, también en las páginas en inglés (hay muchos extranjeros en España que buscan en inglés). Fórmula aprobada: «eliges a la carta lo que quieres medir, sin volante y con el respaldo de Eurofins». En inglés: «you choose exactly what you want to test, no doctor's referral needed, backed by Eurofins». Nunca «tu médico no sabe/no mide esto». Los enlaces a diagnoseum.com llevan parámetros `utm_`. Diagnoseum es intermediario y no tiene dirección propia: quien compra puede sacarse la sangre en **cualquier centro Eurofins** de España y, en Madrid, también en los de **Abolab**; en Sevilla, también en el **laboratorio VIALAB** (aprobado por Paula para la página de Sevilla, sin dirección). En la web no se ponen direcciones concretas de centros (cambian y no se pueden comprobar desde aquí): se dice «en cualquier centro Eurofins de {ciudad}».
 
 ## Estructura
 
@@ -92,9 +92,10 @@ Hecho:
 4c. «Cabin crew meal prep»: `/en/cabin-crew-meal-prep/` (a partir de la guía en inglés).
 4d. TCP de corto radio: `/tcp-corto-radio-que-comer/` y `/en/short-haul-cabin-crew-food/` (madrugones, varios saltos, electrolitos, agua del avión). Enlazado desde las páginas de Madrid y Barcelona.
 5a. Ciudades, primera tanda: Madrid, Barcelona, Vigo y Santander, en castellano y en inglés.
+5b. Ciudades: Valencia y Sevilla (en inglés, «Seville»; en `CIUDADES` el nombre puede ir como pareja castellano e inglés). Publicadas en diciembre de 2026.
 
 Siguiente, por orden:
-5. **Ciudades**: «nutricionista integrativa online en {ciudad}». Una ciudad por semana, en castellano y en inglés, sin esperar a Search Console (decidido por Paula en noviembre de 2026). Pendientes, por orden: Valencia, Sevilla, Bilbao, Zaragoza, Málaga, Alicante, Granada, Valladolid, Oviedo, Gijón. Cada una con contenido local real (los laboratorios de Diagnoseum de esa ciudad) para que no sean páginas copiadas.
+5. **Ciudades**: «nutricionista integrativa online en {ciudad}». Una ciudad por semana, en castellano y en inglés, sin esperar a Search Console (decidido por Paula en noviembre de 2026). Pendientes, por orden: Bilbao, Zaragoza, Málaga, Alicante, Granada, Valladolid, Oviedo, Gijón. Cada una con contenido local real (los laboratorios de Diagnoseum de esa ciudad) para que no sean páginas copiadas.
 6. Escalada, si Paula quiere esos clientes.
 
 Descartado: «dieta azafata 4 días» (busca dietas exprés para perder peso; no es su clienta).

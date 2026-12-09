@@ -16,7 +16,7 @@ CIUDADES = [
     ("barcelona", "Barcelona", ("cualquier centro Eurofins de Barcelona", "any Eurofins centre in Barcelona"), True),
     ("vigo", "Vigo", ("cualquier centro Eurofins de Vigo", "any Eurofins centre in Vigo"), False),
     ("santander", "Santander", ("cualquier centro Eurofins de Santander", "any Eurofins centre in Santander"), False),
-    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),    ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla", "any Eurofins centre in Seville"), False),
+    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),    ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla o en el laboratorio VIALAB", "any Eurofins centre in Seville or at the VIALAB laboratory"), False),
 ]
 
 glow = (ROOT / "planes/glow/index.html").read_text()
