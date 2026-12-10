@@ -265,7 +265,7 @@ VUELO = {
         {
             "h2": "Qué llevar para comer en el avión",
             "ps": [
-                "Con una bolsa térmica pequeña resuelves el vuelo y la primera comida en destino.",
+                "Con una bolsa térmica pequeña resuelves el vuelo. Lo fresco, cómetelo a bordo.",
             ],
             "list_h": "Lo que cabe en la bolsa",
             "list": [
@@ -276,12 +276,12 @@ VUELO = {
                 "Pan de centeno de masa madre.",
                 "Fruta entera.",
             ],
-            "after": "Ojo con dos cosas. Lo que se puede pasar por el control de seguridad depende de cada aeropuerto: algunos, como varios de Londres, ya permiten llevar más líquido. Si llevas yogur, kéfir o caldo, confírmalo antes con la seguridad del aeropuerto. Y Estados Unidos, Australia o Japón restringen la fruta, la verdura y la carne frescas: lo que sobre, cómelo antes de aterrizar o tíralo en el avión.",
+            "after": "Ojo con dos cosas. Lo que se puede pasar por el control de seguridad depende de cada aeropuerto: algunos, como varios de Londres, ya permiten llevar más líquido. Si llevas yogur, kéfir o caldo, confírmalo antes con la seguridad del aeropuerto. Y muchos países restringen la entrada de comida fresca y de productos con carne (Estados Unidos, Australia y Japón son especialmente estrictos): lo que sobre, cómelo antes de aterrizar o tíralo en el avión.",
         },
         {
             "h2": "Agua, a sorbos",
             "ps": [
-                "El aire de cabina es muy seco.[martingill] Bebe agua a sorbos y de forma regular, sin esperar a tener sed. Las infusiones también cuentan.",
+                "El aire de cabina es muy seco.[martingill] Bebe agua a sorbos y de forma regular, sin esperar a tener sed.",
                 "Y el alcohol, en realidad, no ayuda a dormir.[ebrahim] Además, te hace orinar más y concentra la sangre, así que con un aire tan seco te deshidrata todavía más.[hobson]",
             ],
         },
@@ -373,20 +373,20 @@ MEALPREP_EN = {
         {
             "h2": "What to pack",
             "ps": [
-                "A small cool bag covers the flight and your first meal down route.",
+                "A small cool bag covers the flight. Eat the fresh food on board.",
             ],
             "list_h": "In the cool bag",
             "list": [
                 "Boiled eggs and small tins of sardines or mackerel.",
                 "Greek yoghurt or kefir for the flight.",
                 "Carrot, cucumber and pepper sticks.",
-                "Roasted vegetables in a container: they're the hardest thing to find on a layover.",
+                "Roasted vegetables in a container.",
                 "Nuts, seeds and an avocado.",
                 "Whole fruit.",
                 "Chamomile, rooibos or ginger tea, and powdered stock or bone broth for when you land late.",
                 "A glass or steel container, cutlery and a large bottle.",
             ],
-            "after": "Watch out at customs: the US, Australia and Japan restrict fresh fruit, vegetables and meat. Eat whatever's left before landing or bin it on the aircraft. And what you can take through security depends on the airport, so check with them if you're carrying liquids like yoghurt or broth.",
+            "after": "Watch out at customs: many countries restrict fresh food and meat products, and the US, Australia and Japan are especially strict. Eat whatever's left before landing or bin it on the aircraft, and check the rules before you take stock or broth that contains meat. And what you can take through security depends on the airport, so check with them if you're carrying liquids like yoghurt or broth.",
         },
         {
             "h2": "On board",
