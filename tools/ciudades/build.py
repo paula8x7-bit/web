@@ -16,8 +16,19 @@ CIUDADES = [
     ("barcelona", "Barcelona", ("cualquier centro Eurofins de Barcelona", "any Eurofins centre in Barcelona"), True),
     ("vigo", "Vigo", ("cualquier centro Eurofins de Vigo", "any Eurofins centre in Vigo"), False),
     ("santander", "Santander", ("cualquier centro Eurofins de Santander", "any Eurofins centre in Santander"), False),
-    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),    ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla o en el laboratorio VIALAB", "any Eurofins centre in Seville or at the VIALAB laboratory"), False),
+    ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),
+    ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla o en el laboratorio VIALAB", "any Eurofins centre in Seville or at the VIALAB laboratory"), False),
+    ("bilbao", "Bilbao", ("cualquier centro Eurofins de Bilbao", "any Eurofins centre in Bilbao"), False),
+    ("zaragoza", "Zaragoza", ("cualquier centro Eurofins de Zaragoza", "any Eurofins centre in Zaragoza"), False),
 ]
+
+# Línea propia de una ciudad (es, en), debajo de «Con quién trabajo». Solo datos locales comprobados.
+LOCAL = {
+    "zaragoza": (
+        '¿Trabajas a turnos en la fábrica de Figueruelas, en las naves de PLAZA o en un hospital de Zaragoza? Empieza por <a href="/turnos/que-comer-en-el-turno-de-noche/">qué comer en el turno de noche</a> y <a href="/turnos/como-dormir-despues-del-turno-de-noche/">cómo dormir después de un turno de noche</a>.',
+        'Do you work shifts at the Figueruelas car plant, in the PLAZA logistics park or at a hospital in Zaragoza? Start with <a href="/en/what-to-eat-on-night-shift/">what to eat on night shift</a> and <a href="/en/how-to-sleep-after-night-shift/">how to sleep after a night shift</a>.',
+    ),
+}
 
 glow = (ROOT / "planes/glow/index.html").read_text()
 en_home = (ROOT / "en/index.html").read_text()
@@ -90,7 +101,7 @@ def texts(lang, slug, city, centros, crew):
             ],
             "srv_h2": "Cómo trabajar conmigo",
             "srv": [
-                ("Planes ya hechos", "Desde 39,99 €", "Eliges uno de mis planes de 4 semanas y empiezas hoy. Lo sigues en Nutria, que ajusta las cantidades a ti."),
+                ("Planes ya hechos", "Desde 39,99 €", "Eliges uno de mis <a href=\"/planes/\" style=\"color:#5e1a24;border-bottom:1px solid #c9b578\">planes de 4 semanas</a> y empiezas hoy. Lo sigues en Nutria, que ajusta las cantidades a ti."),
                 ("Plan personalizado", "Desde 69 €", "Tu plan hecho a partir de mi cuestionario, tus gustos y tu analítica. Sin videollamada."),
                 ("Con videollamada", "Desde 75 €", "Consulta inicial, seguimiento mensual y seguimiento clínico para casos complejos."),
             ],
@@ -148,6 +159,8 @@ def texts(lang, slug, city, centros, crew):
             "alt": f"/nutricionista-online/{slug}/",
         }
     t["lang"], t["city"] = lang, city
+    if slug in LOCAL:
+        t["crew"] = " ".join(filter(None, [t["crew"], LOCAL[slug][0 if lang == "es" else 1]]))
     return t
 
 
