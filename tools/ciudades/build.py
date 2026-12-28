@@ -19,6 +19,7 @@ CIUDADES = [
     ("valencia", "Valencia", ("cualquier centro Eurofins de Valencia", "any Eurofins centre in Valencia"), False),
     ("sevilla", ("Sevilla", "Seville"), ("cualquier centro Eurofins de Sevilla o en el laboratorio VIALAB", "any Eurofins centre in Seville or at the VIALAB laboratory"), False),
     ("zaragoza", "Zaragoza", ("cualquier centro Eurofins de Zaragoza", "any Eurofins centre in Zaragoza"), False),
+    ("malaga", ("Málaga", "Malaga"), ("cualquier centro Eurofins de Málaga", "any Eurofins centre in Malaga"), True),
 ]
 
 # Línea propia de una ciudad (es, en), debajo de «Con quién trabajo». Solo datos locales comprobados.
@@ -26,6 +27,10 @@ LOCAL = {
     "zaragoza": (
         '¿Trabajas a turnos en la fábrica de Figueruelas, en las naves de PLAZA o en un hospital de Zaragoza? Empieza por <a href="/turnos/que-comer-en-el-turno-de-noche/">qué comer en el turno de noche</a> y <a href="/turnos/como-dormir-despues-del-turno-de-noche/">cómo dormir después de un turno de noche</a>.',
         'Do you work shifts at the Figueruelas car plant, in the PLAZA logistics park or at a hospital in Zaragoza? Start with <a href="/en/what-to-eat-on-night-shift/">what to eat on night shift</a> and <a href="/en/how-to-sleep-after-night-shift/">how to sleep after a night shift</a>.',
+    ),
+    "malaga": (
+        '¿Trabajas a turnos en un hospital de Málaga o en la hostelería de la Costa del Sol? Empieza por <a href="/turnos/que-comer-en-el-turno-de-noche/">qué comer en el turno de noche</a> y <a href="/turnos/como-dormir-despues-del-turno-de-noche/">cómo dormir después de un turno de noche</a>.',
+        'Do you work shifts at a hospital in Malaga or in hospitality on the Costa del Sol? Start with <a href="/en/what-to-eat-on-night-shift/">what to eat on night shift</a> and <a href="/en/how-to-sleep-after-night-shift/">how to sleep after a night shift</a>.',
     ),
 }
 

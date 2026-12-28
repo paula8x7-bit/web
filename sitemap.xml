@@ -323,6 +323,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/zaragoza/"/>
   </url>
   <url>
+    <loc>https://paularubionutricionista.com/nutricionista-online/malaga/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paularubionutricionista.com/nutricionista-online/malaga/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paularubionutricionista.com/en/nutritionist/malaga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/malaga/"/>
+  </url>
+  <url>
+    <loc>https://paularubionutricionista.com/en/nutritionist/malaga/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://paularubionutricionista.com/nutricionista-online/malaga/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://paularubionutricionista.com/en/nutritionist/malaga/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://paularubionutricionista.com/nutricionista-online/malaga/"/>
+  </url>
+  <url>
     <loc>https://paularubionutricionista.com/tcp-corto-radio-que-comer/</loc>
     <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
