@@ -94,9 +94,10 @@ Hecho:
 5a. Ciudades, primera tanda: Madrid, Barcelona, Vigo y Santander, en castellano y en inglés.
 5b. Ciudades: Valencia y Sevilla (en inglés, «Seville»; en `CIUDADES` el nombre puede ir como pareja castellano e inglés). Publicadas en diciembre de 2026.
 5c. Ciudades: Zaragoza, publicada el 21 de diciembre de 2026, con una línea local propia (`LOCAL` en `tools/ciudades/build.py`) para quien trabaja a turnos.
+5d. Ciudades: Málaga (en inglés, «Malaga»), publicada el 1 de enero de 2027, con la línea de tripulaciones (el aeropuerto es una base grande) y una línea local para quien trabaja a turnos en hospitales y en la hostelería de la Costa del Sol.
 
 Siguiente, por orden:
-5. **Ciudades**: «nutricionista integrativa online en {ciudad}». Una ciudad por semana, en castellano y en inglés, sin esperar a Search Console (decidido por Paula en noviembre de 2026). Bilbao está hecha en la rama `seo/nutricionista-online-bilbao`, sin publicar: falta que Paula confirme el centro para las analíticas. Pendientes, por orden: Málaga, Alicante, Granada, Valladolid, Oviedo, Gijón. Cada una con contenido local real (los laboratorios de Diagnoseum de esa ciudad) para que no sean páginas copiadas.
+5. **Ciudades**: «nutricionista integrativa online en {ciudad}». Una ciudad por semana, en castellano y en inglés, sin esperar a Search Console (decidido por Paula en noviembre de 2026). Bilbao está hecha en la rama `seo/nutricionista-online-bilbao`, sin publicar: falta que Paula confirme el centro para las analíticas. Pendientes, por orden: Alicante, Granada, Valladolid, Oviedo, Gijón. Cada una con contenido local real (los laboratorios de Diagnoseum de esa ciudad) para que no sean páginas copiadas.
 6. Escalada, si Paula quiere esos clientes.
 
 Descartado: «dieta azafata 4 días» (busca dietas exprés para perder peso; no es su clienta).
